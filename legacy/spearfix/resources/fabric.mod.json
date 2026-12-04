@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "spearfix",
+  "version": "1.1.1",
+  "name": "SpearFix",
+  "description": "Resolves item damage-type holders against the live world registry so spear attacks can be sent to clients.",
+  "authors": [
+    "BFoxB"
+  ],
+  "entrypoints": {
+    "main": [
+      "ys.spearfix.SpearFix"
+    ]
+  },
+  "mixins": [
+    "spearfix.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~26.2"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "ys.zhfix.rei.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+    "ReiFreshScissorMixin",
+    "ReiMenuClampMixin",
+    "ReiCraftableFilterFixMixin",
+    "ReiCraftableInvStacksMixin",
+    "ReiCraftableDebounceMixin",
+    "ReiScreenShowMixin",
+    "ReiSearchFieldLocationMixin"
+  ]
+}

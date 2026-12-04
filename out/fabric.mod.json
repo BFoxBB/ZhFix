@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "zhfix",
+  "version": "1.6.2",
+  "name": "ZhFix",
+  "description": "Fixes spear damage-type holders, client exit hangs, MaLiLib actionbar placeholders, overlapping No Chat Reports / In-Game Account Switcher buttons, WE_GUI multiplayer selections via the WorldEdit CUI protocol, off-thread chat wrapping that aborted world saving, REI popup menus that were placed off-screen, REI submenus whose entries were clipped away by an empty scissor, and REI 26.2's search-field location enum showing .name() instead of translations plus the missing crafting table icon on the craftable filter button.",
+  "authors": [
+    "BFoxB"
+  ],
+  "entrypoints": {
+    "main": [
+      "ys.zhfix.ZhFix"
+    ],
+    "client": [
+      "ys.zhfix.ZhFixClient"
+    ]
+  },
+  "mixins": [
+    "zhfix.mixins.json",
+    "zhfix.wegui.mixins.json",
+    "zhfix.rei.mixins.json"
+  ],
+  "suggests": {
+    "wegui": "*",
+    "worldeditcui_protocol": "*",
+    "roughlyenoughitems": "*"
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~26.2"
+  }
+}
